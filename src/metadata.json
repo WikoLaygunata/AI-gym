@@ -1,0 +1,5 @@
+{
+  "name": "FitGym AI",
+  "description": "An intelligent gym recommender that generates personalized workout routines and nutrition plans based on your goals, using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
